@@ -1,13 +1,12 @@
 file_format: "1"
 id: charybdis
-name: Charybdis
+name: Charybdis XIAO Plus Rev O 3x6
 type: shield
-url: https://github.com/Bastardkb/Charybdis/
-requires: [pro_micro]
+url: https://github.com/semigorou/XIAO-nRF52840-Plus-Semigoro
+requires: [seeed_xiao]
 features:
   - keys
   - pointer
-  - underglow
 siblings:
   - charybdis_left
   - charybdis_right
