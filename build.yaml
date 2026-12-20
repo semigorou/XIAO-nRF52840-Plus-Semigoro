@@ -1,10 +1,10 @@
 include:
   - board: seeeduino_xiao_ble
     shield: charybdis_left
-    artifact-name: charybdis-xiao-plus-revG-left
+    artifact-name: charybdis-xiao-plus-revO-3x6-left
   - board: seeeduino_xiao_ble
     shield: charybdis_right
-    artifact-name: charybdis-xiao-plus-revG-right-central
+    artifact-name: charybdis-xiao-plus-revO-3x6-right-central
   - board: seeeduino_xiao_ble
     shield: settings_reset
     artifact-name: charybdis-xiao-plus-settings-reset

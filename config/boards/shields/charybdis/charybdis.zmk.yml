@@ -1,12 +1,13 @@
 file_format: "1"
 id: charybdis
-name: Charybdis XIAO Plus Rev G
+name: Charybdis
 type: shield
 url: https://github.com/Bastardkb/Charybdis/
-requires: [seeed_xiao]
+requires: [pro_micro]
 features:
   - keys
   - pointer
+  - underglow
 siblings:
   - charybdis_left
   - charybdis_right

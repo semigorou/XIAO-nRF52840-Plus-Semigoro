@@ -7,17 +7,48 @@
 #include "charybdis.dtsi"
 
 &kscan0 {
-    /* Rev G: C1 D3, C2 D0, C3 D9, C4 D10, C5 D11, C6 D12 */
-    col-gpios = <&gpio0 29 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
+	col-gpios = <&gpio0 29 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
                 <&gpio0 2 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
                 <&gpio1 14 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
                 <&gpio1 15 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
                 <&gpio0 15 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>,
                 <&gpio0 19 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>;
 };
-&left_encoder {
-    status = "okay";
-};
+
 //RGB bus
 
 
+
+/ {
+    chosen {
+        zmk,kscan = &left_composite;
+    };
+
+    five_way: five_way {
+        compatible = "zmk,kscan-gpio-direct";
+        wakeup-source;
+        debounce-press-ms = <5>;
+        debounce-release-ms = <5>;
+        /* UP, DOWN, LEFT, RIGHT, CENTER; each switch closes to GND. */
+        input-gpios = <&gpio1 11 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+                      <&gpio1 13 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+                      <&gpio1 1  (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+                      <&gpio1 3  (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+                      <&gpio1 5  (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
+    };
+
+    left_composite: left_composite {
+        compatible = "zmk,kscan-composite";
+        rows = <5>;
+        columns = <6>;
+        wakeup-source;
+
+        matrix {
+            kscan = <&kscan0>;
+        };
+        joystick {
+            kscan = <&five_way>;
+            row-offset = <4>;
+        };
+    };
+};

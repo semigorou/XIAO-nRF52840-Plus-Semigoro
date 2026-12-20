@@ -1,0 +1,19 @@
+{
+  "reference_repository": "semigorou/zmk-config-nicenanov2-GERBER-adapter_Y13-3-6",
+  "reference_commit": "570f8c130b740ee5826e7bdce8d4dec7f1c40920",
+  "pcb_revision": "O",
+  "key_count": 49,
+  "layers": 4,
+  "matrix_rows_used": 4,
+  "left_five_way": [
+    "D6",
+    "D8",
+    "D13",
+    "D17",
+    "D18"
+  ],
+  "unused_row": "D7/R5",
+  "hardware_tested": false,
+  "charybdis.keymap_sha256": "ed7d9d33232f229fb352e3fcd13838aecd0226f5e26ffe04a35981842c2a5868",
+  "charybdis.json_sha256": "f8997d5033e2706dcc4cb2d788428d7d7651804bbc88087e5f41be4a47eb1d2f"
+}

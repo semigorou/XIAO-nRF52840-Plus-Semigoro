@@ -1,4 +1,4 @@
-name: Build XIAO Plus Rev G firmware
+name: Build XIAO Plus Rev O 3x6 firmware
 on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check Rev G wiring
+      - name: Check Rev O 3x6 wiring
         run: python3 tools/check_pins.py
   build:
     needs: validate
