@@ -65,7 +65,7 @@
         layer_1 {
             bindings = <
                 &kp ESC         &none      &kp LC(W)  &kp LG(E)   &kp LG(R)  &kp LC(T)          &kp LC(Y)  &kp END      &kp LPAR   &kp RPAR   &kp MINUS   &kp INT_YEN
-                &kp CAPS        &none      &kp PSCRN  &kp LG(D)   &kp LC(C)  &kp LC(X)          &kp DEL    &kp LC(V)    &kp DEL    &kp LG(L)  &none      &kp LS(BSLH)
+                &kp CAPS        &none      &kp PSCRN  &kp LG(D)   &kp LC(C)  &kp LC(X)          &kp DEL    &kp LC(V)    &kp DEL    &kp LG(L)  &kp LG(H)   &kp LS(BSLH)
                 &kp LCTRL       &kp LC(Z)  &none      &kp LC(Z)   &kp LC(A)  &kp BACKSPACE      &kp LC(N)  &kp LC(V)    &kp COMMA  &kp DOT    &kp FSLH   &kp UNDERSCORE
 
                                               &kp LALT   &kp SPACE  &trans                      &mo 2     &kp ENTER
